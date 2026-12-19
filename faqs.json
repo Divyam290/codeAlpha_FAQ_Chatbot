@@ -1,0 +1,44 @@
+{
+    "faqs": [
+        {
+            "question": "What is Python?",
+            "answer": "Python is a high-level programming language used for web development, AI, data science and automation."
+        },
+        {
+            "question": "What is Artificial Intelligence?",
+            "answer": "Artificial Intelligence is a technology that enables machines to perform tasks that normally require human intelligence."
+        },
+        {
+            "question": "What is Machine Learning?",
+            "answer": "Machine Learning is a branch of AI that allows computers to learn from data and improve their performance."
+        },
+        {
+            "question": "What is HTML?",
+            "answer": "HTML stands for HyperText Markup Language. It is used to create the structure of web pages."
+        },
+        {
+            "question": "What is CSS?",
+            "answer": "CSS stands for Cascading Style Sheets. It is used to design and style web pages."
+        },
+        {
+            "question": "What is Java?",
+            "answer": "Java is a high-level, object-oriented programming language used to develop applications."
+        },
+        {
+            "question": "What is a Database?",
+            "answer": "A database is an organized collection of data that can be stored, managed and accessed easily."
+        },
+        {
+            "question": "What is an Operating System?",
+            "answer": "An Operating System is system software that manages computer hardware and software resources."
+        },
+        {
+            "question": "What is a Computer?",
+            "answer": "A computer is an electronic device that accepts data, processes it and produces information."
+        },
+        {
+            "question": "What is the Internet?",
+            "answer": "The Internet is a global network that connects computers and devices to share information."
+        }
+    ]
+}
